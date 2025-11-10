@@ -1,0 +1,1 @@
+{"jean": {"note": 20, "appreciation": "tres bon"}, "claude": {"note": 12, "appreciation": "pas bon"}, "yoane": {"note": 20, "appreciation": "tres bon"}, "nico": {"note": 20, "appreciation": "pas mal"}, "mic": {"note": "30", "appreciation": "trop fou"}, "encore": {"note": "1", "appreciation": "nul"}}
